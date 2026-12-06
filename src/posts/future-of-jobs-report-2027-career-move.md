@@ -6,7 +6,8 @@ excerpt: "Use the Future of Jobs Report 2027 to identify adjacent roles, check l
 draft: true
 ---
 
-{add banner image here}
+<img width="2240" height="1260" alt="blog-banner-11" src="https://github.com/user-attachments/assets/78c0d692-2282-4474-b7a7-0677e46ebdd7" />
+
 
 You keep seeing job descriptions that ask for AI skills. Some want someone who can automate a workflow. Others want someone who can check work produced by AI. If you have one evening a week to learn something new, where should you spend it?
 
@@ -24,7 +25,8 @@ The report identifies security management specialists, process automation specia
 
 The report draws on major employers’ expectations over several years. If your next move depends on hiring at small businesses in a single city, give current local postings and conversations with local hiring teams greater weight. Use the global outlook to expand the set of roles you consider. Use your market to narrow it again.
 
-[Image suggestion: Two columns showing how a global occupation forecast and current local job openings answer different career questions.]
+<img width="2240" height="1260" alt="blog-banner-12" src="https://github.com/user-attachments/assets/c31123f8-96da-4aa9-a436-b9193b4597f9" />
+
 
 ## Which signals should change your career plan?
 
