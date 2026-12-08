@@ -6,7 +6,7 @@ excerpt: "Compare 10 open-source n8n alternatives by workflow style, self-hostin
 draft: true
 ---
 
-{add banner image here}
+<img width="2240" height="1260" alt="golpo-ai-banner" src="https://github.com/user-attachments/assets/eabf1984-ebf9-45f3-b0b5-92019dff52fa" />
 
 A workflow that runs perfectly on Monday can still create duplicate records the first time it retries. That is why the best replacement depends on what your workflows do when something goes wrong.
 
