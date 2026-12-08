@@ -6,8 +6,6 @@ excerpt: "Compare 10 open-source n8n alternatives by workflow style, self-hostin
 draft: true
 ---
 
-<img width="2240" height="1260" alt="golpo-ai-banner" src="https://github.com/user-attachments/assets/eabf1984-ebf9-45f3-b0b5-92019dff52fa" />
-
 A workflow that runs perfectly on Monday can still create duplicate records the first time it retries. That is why the best replacement depends on what your workflows do when something goes wrong.
 
 Start with **[Activepieces](https://www.activepieces.com/) or [Automatisch](https://automatisch.io/)** if you want an editor for connecting business apps. Choose **[Node-RED](https://nodered.org/)** if you need to route messages between devices, webhooks, and services. If your team already writes scripts, **[Windmill](https://www.windmill.dev/)** is a better place to start. Data pipelines, infrastructure workflows, and [Kubernetes](https://kubernetes.io/) jobs have their own options in the table below.
