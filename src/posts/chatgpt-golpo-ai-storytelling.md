@@ -6,7 +6,7 @@ excerpt: "Turn a story idea into a short narrated video by drafting the script i
 draft: true
 ---
 
-{add banner image here}
+<img width="2240" height="1260" alt="golpo-ai-banner" src="https://github.com/user-attachments/assets/2a492bec-1ca0-44b7-9cc5-8221c0456782" />
 
 The first ferry is an hour away, the path is dark, and a trail of footprints stops at the last lantern. That is enough to start a one-minute story.
 
