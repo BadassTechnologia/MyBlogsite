@@ -5,7 +5,8 @@ category: tech
 excerpt: "Explore forward deployed engineering jobs for 2027, compare employer signals, and build a portfolio that shows you can take an AI workflow into production."
 draft: true
 ---
-{add banner image here}
+<img width="2240" height="1260" alt="blog-banner-14" src="https://github.com/user-attachments/assets/de6be210-c45a-4a28-9e83-b07040ff9765" />
+
 
 A customer asks for an AI assistant that can answer questions from internal documents. The demo works on ten handpicked examples. During the pilot, the team discovers that permissions differ across employees, the newest policy has two versions, and nobody knows who will maintain the system after launch. A forward deployed engineer helps the customer and the product team turn that pilot into something employees can rely on.
 
