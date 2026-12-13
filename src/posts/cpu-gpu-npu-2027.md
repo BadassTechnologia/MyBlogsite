@@ -1,12 +1,12 @@
 ---
 title: "CPU vs. GPU vs. NPU: Which Processor Do You Need in 2027?"
 date: 2026-12-03
-category: tech
+category: tech, education, AI
 excerpt: "Compare CPUs, GPUs, and NPUs by workload, software support, memory, latency, and battery life before choosing a 2027 PC."
 draft: true
 ---
 
-{add banner image here}
+<img width="2240" height="1260" alt="blog-banner-16" src="https://github.com/user-attachments/assets/1bfcbe63-4c6b-43b4-bb6e-3ea40a3bb619" />
 
 A laptop can advertise three processors and still run your most important AI task on only one of them. The difference is the software path. If your app has an execution backend for a particular neural processor, it may run an effect continuously with little battery overhead. If the model contains operations that backend cannot handle, the same app may use the GPU, send part of the work to the CPU, or fail to offer the feature at all.
 
@@ -26,6 +26,8 @@ A single app can use all three. A video call might use the CPU to manage the app
 
 A CPU is designed to handle a wider variety of instructions and program flow. Its cores and caches serve everything from an operating system scheduler to a compiler and a database. In a program that keeps changing what it does next, this flexibility is valuable. A smaller neural model can also work well on a CPU when it already has optimized operations, fits comfortably in memory, and runs only occasionally.
 
+<img width="2240" height="1260" alt="blog-banner-17" src="https://github.com/user-attachments/assets/e30d080d-aa29-47fd-af66-0d0b7d76cf51" />
+
 Consider an app that classifies a short piece of text each time the user saves a file. It first loads the document, cleans the input, and eventually records the result. Offloading the model may help if inference is the slow step. If loading the file and preparing the text account for most of the response time, the faster model path has limited room to help. Measure the time from pressing Save to receiving the result. Then measure the model call alone. That comparison tells you where to focus.
 
 For developers buying a machine, give the CPU credit for work that is easy to overlook. A GPU does not automatically speed up every step in a build. Dependency resolution, source transformation, test setup, and image compression may all run elsewhere. If your slowest task is a build that uses only a few threads at a time, a benchmark that uses every CPU core can also be misleading. Run one clean build and one typical incremental build before deciding what you need.
@@ -33,6 +35,9 @@ For developers buying a machine, give the CPU credit for work that is easy to ov
 ## What a GPU does well
 
 A GPU is designed to do many operations in parallel. That makes it a natural fit for rendering pixels and for computational workloads that can divide work into many similar operations. Neural networks often use matrix and tensor operations that fit this pattern. Many discrete GPUs also ship with dedicated video memory. Integrated GPUs typically share system memory, so their usable capacity and performance can depend on the platform and other applications.
+
+<img width="2240" height="1260" alt="blog-banner-18" src="https://github.com/user-attachments/assets/cc43d326-0ecd-4bfe-b39e-aaa4652c09b9" />
+
 
 For gaming, start with the game at your intended resolution and graphics settings. Check typical frame rates and how consistently frames arrive. A high average can hide brief pauses that matter in a competitive game. Also check whether the CPU caps performance in demanding scenes. At low graphics settings, a game can spend more time preparing the next frame than drawing it. An NPU rating cannot tell you how well the graphics card will run that game.
 
@@ -44,11 +49,14 @@ If memory is tight, the software may split work or move data between system memo
 
 An NPU specializes in operations used by neural networks. In a laptop, the attraction is often the ability to run an appropriate model efficiently while other parts of the machine work or idle. Examples can include real-time camera or audio effects and some local inference. The important condition is that the application, model, and hardware backend all support the same path.
 
+<img width="2240" height="1260" alt="blog-banner-19" src="https://github.com/user-attachments/assets/e54dbd6d-5f09-4ad1-a628-1e31a43731cc" />
+
 Check the application documentation before relying on the chip’s marketing label. A system can include an NPU while an editor you care about supports only a GPU backend. A newer driver or compatible runtime can change that in 2027, but treat that as an upgrade possibility until the app vendor documents it or you verify it directly. Development preview support is useful for experiments. Fleet purchases need a plan for what works today and how a feature behaves if the accelerator is unavailable.
 
 A result may also use more than one processor. Model preparation and postprocessing can stay on the CPU, and some operations may be routed through another backend. The exact behavior depends on the runtime. [Windows ML](https://learn.microsoft.com/en-us/windows/ai/new-windows-ml/supported-execution-providers) documents device and execution provider choices. If you are building an app, log the provider used, the model format, and whether any part of the workload fell back. That makes a support report much more useful than a statement that a device has AI hardware.
 
-[Image suggestion: Diagram showing the CPU preparing inputs, the GPU rendering frames, and a compatible NPU serving an inference step, with fallback shown separately.]
+<img width="2240" height="1260" alt="blog-banner-20" src="https://github.com/user-attachments/assets/2cb2e3dc-0971-47d7-9554-40eb9ee6ebe7" />
+
 
 ## Why TOPS cannot decide the purchase
 
