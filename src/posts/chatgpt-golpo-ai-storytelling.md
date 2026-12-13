@@ -20,6 +20,8 @@ This guide builds a one-minute story about a lantern keeper who finds footprints
 
 Write a brief before opening either tool. Name the audience, the format, the approximate running time, and the one question that keeps someone watching. For this example, the audience is general, the format is a narrated one-minute story, and the question is who left the tracks at a lantern nobody has visited since the storm.
 
+<img width="1470" height="746" alt="Screenshot 2026-12-13 at 11 34 20 AM" src="https://github.com/user-attachments/assets/0645dd59-486e-4f0d-b6a8-395a42c8a5b3" />
+
 Give the story one protagonist and one immediate goal. The lantern keeper needs to relight the lamps before the first ferry arrives. The footprints interrupt that plan. Since the audience knows why the keeper is outside, following the tracks feels like a decision with a cost. She is using time she had set aside for lighting the lamps.
 
 Choose one visual detail that can return later. In this example, the keeper carries a brass key. She finds that the same key fits an old lantern control box. That gives the final action a connection to something viewers saw in the opening. Put the key in the first scene description so it has a chance to appear on screen before the reveal.
@@ -101,6 +103,8 @@ For classroom material, ask [ChatGPT](https://chatgpt.com/) to flag terms a lear
 
 The same check helps with a promotional video. Specify the problem the audience faces and show the action the product supports. Verify demonstrations and product claims before generating the narration. A polished cut will carry whatever story you gave it, including a claim you have not checked.
 
+https://youtu.be/Q1IUOHlBEo8?si=m1dZPT4Ynhfjfo9z
+
 ## Use the workflow for a developer demo or game tutorial
 
 Start from a working build, a tested command, or a recorded playthrough. Give [ChatGPT](https://chatgpt.com/) the verified sequence and ask it to turn the steps into narration for a specific viewer. A developer learning the feature needs the inputs, expected output, and one common failure. A player learning a mechanic needs to see the action, the visual cue that confirms it worked, and the rule that determines when to use it. Show those details in the opening scene plan.
@@ -115,7 +119,7 @@ Build the story around one question and four visual beats. Use [ChatGPT](https:/
 
 ## References
 
+- [Tutorial](https://youtube.com/shorts/oxcFxzI_4NM)
 - [OpenAI guide to using ChatGPT for writing](https://openai.com/chatgpt/use-cases/writing-with-ai/)
 - [Golpo guide to Prompt Mode and Script Mode](https://video.golpoai.com/guide/golpo-prompt-vs-script-mode-guide)
 - [Golpo AI tutorial and video controls](https://video.golpoai.com/guide/golpo-ai-complete-tutorial)
-- [Golpo official pricing](https://video.golpoai.com/pricing)
