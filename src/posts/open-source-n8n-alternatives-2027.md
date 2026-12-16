@@ -34,7 +34,8 @@ Software prices refer to the listed editions. Hosting, third-party APIs, and pai
 
 ## 1. Activepieces for visual app automation
 
-![Activepieces official site for visual workflow automation](/assets/img/uploads/n8n-alternatives/activepieces.webp)
+<img width="1470" height="813" alt="Screenshot 2026-12-16 at 5 14 56 PM" src="https://github.com/user-attachments/assets/11091fd3-d681-429b-b046-200d21b3c743" />
+
 
 [Activepieces](https://www.activepieces.com/) suits a team moving familiar trigger-and-action workflows off [n8n](https://n8n.io/). A sales team might start with a new form submission, check whether the submitter already exists in its customer database, and notify an account owner when a record needs review. The editor gives each action its own step so you can inspect where a value originated and where it is sent. Before migrating, check for the specific events and actions you need in each connector. An integration that can create a record might offer a different set of triggers from the one you used in [n8n](https://n8n.io/).
 
