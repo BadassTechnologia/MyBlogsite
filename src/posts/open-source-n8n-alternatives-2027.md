@@ -5,6 +5,7 @@ category: tech
 excerpt: "Compare 10 open-source n8n alternatives by workflow style, self-hosting cost, and use case, from visual app automation to Kubernetes jobs."
 draft: true
 ---
+<img width="2240" height="1260" alt="blog-banner-10" src="https://github.com/user-attachments/assets/afcd9340-f47a-486c-a841-66c6e877dd19" />
 
 A workflow that runs perfectly on Monday can still create duplicate records the first time it retries. That is why the best replacement depends on what your workflows do when something goes wrong.
 
