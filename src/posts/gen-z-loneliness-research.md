@@ -5,7 +5,8 @@ category: health
 excerpt: "Explore what loneliness surveys measure, why young people may feel disconnected, and what research says about social media, transitions, and belonging."
 draft: true
 ---
-{add banner image here}
+<img width="2240" height="1260" alt="blog-banner-11" src="https://github.com/user-attachments/assets/72261802-e164-43d9-a193-bef923849fa3" />
+
 
 A student can spend the day in lectures, reply to a group chat during dinner, and still feel like there is nobody they can call when they are upset. A remote worker can spend most of the day alone and feel well supported by two close friends. These examples help explain why the number of contacts on someone's phone and their experience of loneliness can tell different stories.
 
@@ -36,7 +37,8 @@ Suppose a 22-year-old in a current survey reports less companionship than a 52-y
 
 The WHO results therefore support taking loneliness among adolescents and young adults seriously. They give less direct support to the claim that a named generation is uniquely lonely compared with every generation before it. For a local program, the more useful question might be which young people report unmet needs and what kinds of opportunities for connection are available where they live.
 
-[Image suggestion: Three overlapping examples of contact frequency, access to support, and felt belonging, with a note that researchers measure them separately.]
+<img width="2240" height="1260" alt="blog-banner-12" src="https://github.com/user-attachments/assets/cb3e7ab5-681c-433f-9b9c-93201fea79f2" />
+
 
 ## Why can transitions disrupt belonging?
 
