@@ -11,24 +11,24 @@ A workflow that runs perfectly on Monday can still create duplicate records the 
 
 Start with **[Activepieces](https://www.activepieces.com/) or [Automatisch](https://automatisch.io/)** if you want an editor for connecting business apps. Choose **[Node-RED](https://nodered.org/)** if you need to route messages between devices, webhooks, and services. If your team already writes scripts, **[Windmill](https://www.windmill.dev/)** is a better place to start. Data pipelines, infrastructure workflows, and [Kubernetes](https://kubernetes.io/) jobs have their own options in the table below.
 
-Open source describes the software licence. It does not eliminate the cost of running a server, retaining logs, or maintaining integrations. The comparison uses the entry cost for the open-source or community edition so every row starts from a comparable baseline. Where a project also sells hosted or enterprise features, check the linked official pricing before buying.
+Open source describes the software licence. It does not eliminate the cost of running a server, retaining logs, or maintaining integrations. Minimum price is the software licence cost for the self-hosted edition. Hosting, storage, maintenance, and paid integrations can add costs. Where a project also sells hosted or enterprise features, check the linked official pricing before buying.
 
 ![n8n official landing page for workflow automation](/assets/img/uploads/n8n-alternatives/n8n.webp)
 
 ## Compare all 10 tools
 
-| Tool | Starting software price | How you build | Key features and best fit |
-| --- | --- | --- | --- |
-| [Activepieces](https://www.activepieces.com/) | self-hosted community edition | Visual flows | App connectors, triggers, and multi-step business workflows |
-| [Automatisch](https://automatisch.io/) | self-hosted community edition | Visual flows | Straightforward app-to-app automation |
-| [Node-RED](https://nodered.org/) |  self-hosted | Browser-based node editor | MQTT, HTTP events, message transformation, and edge devices |
-| [Windmill](https://www.windmill.dev/) |  self-hosted open-source option | Scripts and visual flows | Script inputs, jobs, schedules, and internal tools |
-| [Kestra](https://kestra.io/) |  self-hosted open-source edition | Declarative YAML | Scheduling, orchestration, and task execution history |
-| [Huginn](https://github.com/huginn/huginn) | self-hosted | Configured agents | Website and feed monitoring with event chains |
-| [Apache Airflow](https://airflow.apache.org/) | self-hosted | Python-defined workflows | Scheduled data pipelines, dependencies, and backfills |
-| [Prefect](https://www.prefect.io/) | self-hosted server | Python functions | Flow and task state, retries, and deployment management |
-| [StackStorm](https://stackstorm.com/) | self-hosted | Rules and actions | Event-driven operations and infrastructure runbooks |
-| [Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/) | self-hosted | [Kubernetes](https://kubernetes.io/) manifests | Container-native jobs, parallel steps, and dependencies |
+| Tool | Key features | Minimum price | Best for | Free/Paid | How you build |
+| ---- | ------------ | ------------- | -------- | --------- | ------------- |
+| [Activepieces](https://www.activepieces.com/) | App connectors, triggers, and multi-step workflows | $0 (Community edition) | Business app automation | Free self-hosted, paid plans available | Visual flows |
+| [Automatisch](https://automatisch.io/) | App connectors and multi-step actions | $0 (Community edition) | Straightforward app-to-app automation | Free self-hosted, paid editions available | Visual flows |
+| [Node-RED](https://nodered.org/) | MQTT, HTTP events, and message transformation | $0 | IoT and edge automation | Free self-hosted | Browser-based node editor |
+| [Windmill](https://www.windmill.dev/) | Script inputs, scheduled jobs, and internal tools | $0 (Open-source edition) | Developer-led automation and internal tools | Free self-hosted, paid editions available | Scripts and visual flows |
+| [Kestra](https://kestra.io/) | Scheduling, task orchestration, and execution history | $0 (Open-source edition) | Teams managing workflows in Git | Free self-hosted, paid cloud and enterprise options | Declarative YAML |
+| [Huginn](https://github.com/huginn/huginn) | Website and feed monitoring, plus event chains | $0 | Monitoring changes across sites and feeds | Free self-hosted | Configured agents |
+| [Apache Airflow](https://airflow.apache.org/) | Dependency management, scheduling, and backfills | $0 | Scheduled data pipelines | Free self-hosted | Python-defined workflows |
+| [Prefect](https://www.prefect.io/) | Flow and task state, retries, and deployment management | $0 (Open-source server) | Python-native workflow orchestration | Free self-hosted, paid cloud plans available | Python functions |
+| [StackStorm](https://stackstorm.com/) | Event rules, actions, and integrations | $0 | IT operations and infrastructure runbooks | Free self-hosted | Rules and actions |
+| [Argo Workflows](https://argo-workflows.readthedocs.io/en/latest/) | Container jobs, parallel steps, and dependencies | $0 | Kubernetes-native batch and workflow jobs | Free self-hosted | [Kubernetes](https://kubernetes.io/) manifests |
 
 Software prices refer to the listed editions. Hosting, third-party APIs, and paid connectors can add costs. This is a guide for 2027 planning using product information checked in November 2026.
 
