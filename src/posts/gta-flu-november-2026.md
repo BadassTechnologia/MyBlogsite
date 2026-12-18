@@ -1,11 +1,12 @@
 ---
 title: "What Was GTA Flu? Inside the November 19, 2026 GTA 6 Launch"
-date: 2026-11-25
+date: 2026-11-20
 category: tech
 excerpt: "What GTA Flu meant when GTA 6 launched, how one Belfast school responded, and what launch sales can tell us about the hype."
 draft: true
 ---
-{add banner image here}
+<img width="2240" height="1260" alt="blog-banner-23" src="https://github.com/user-attachments/assets/e8e83774-0b7b-4d63-bd58-616853267dd8" />
+
 
 On Thursday, November 19, 2026, a new Grand Theft Auto game went on sale for the first time in more than a decade. A school in Belfast had already planned for a peculiar problem. What if some students decided that opening day in Vice City was more important than a Thursday in class? The school's response, according to reporting ahead of the launch, was a draw for console gift cards for pupils who attended on two consecutive days.
 
@@ -31,7 +32,8 @@ Rockstar confirmed that Grand Theft Auto VI became available on November 19 for 
 
 That sequence is important if you are reading the story in hindsight. A quote from a school before release can show that staff expected disruption, while a figure published afterward can show that consumers bought the game in large numbers. Putting the two in order helps you see what is still missing. Neither piece of evidence counts how many pupils were absent for the game.
 
-[Image suggestion: A three-date timeline with the Belfast attendance story, Rockstar's console release, and Take-Two's retail sales announcement.]
+<img width="2240" height="1260" alt="blog-banner-25" src="https://github.com/user-attachments/assets/557dc2be-baa0-4587-8093-17ae2ba429f0" />
+
 
 ## How did the Belfast school respond?
 
@@ -68,6 +70,8 @@ An investor can learn about demand from the announcement and still need quarterl
 A defensible estimate would start with a clear definition. For example, a school could count unexcused absences on November 19 and 20, then compare those numbers with absences on similar Thursdays and Fridays. It would need to account for calendar changes, illnesses, and disruptions that could make the comparison misleading. Even an unusual increase would show correlation with the release date. Understanding why students stayed away would call for additional evidence.
 
 A workplace study would face a different problem. A scheduled holiday and an unplanned sick day can both reduce staffing but carry different implications. If researchers were to track only reported sick leave, they might miss most of the people who simply requested the day off. Conversely, a spike in leave forms might indicate that workers planned around a high-profile event in line with workplace policy. Neither measure automatically shows deception or lost productivity.
+
+<img width="2240" height="1260" alt="blog-banner-24" src="https://github.com/user-attachments/assets/9ecf746c-c331-49f9-9077-e6873863ac76" />
 
 The best reading of the coverage is therefore local and specific. We can say a named school reportedly offered an attendance incentive. We can say that the game launched on the date Rockstar announced and that the publisher reported extraordinary opening sales. We cannot infer a global absence total from those observations. The absence story would need a separate dataset to move from a vivid anecdote to a measured phenomenon.
 
