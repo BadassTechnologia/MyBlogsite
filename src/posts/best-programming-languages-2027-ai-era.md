@@ -6,7 +6,8 @@ excerpt: "Choose a programming language by the work you want to do and learn how
 draft: true
 ---
 
-{add banner image here}
+<img width="2240" height="1260" alt="blog-banner-26" src="https://github.com/user-attachments/assets/fa75247d-e524-4581-a722-fe1dda84943c" />
+
 
 A coding assistant can write a working first draft of a Python script, a TypeScript component or a SQL query. It can also give a convincing explanation for code that drops valid records or relies on a library your team cannot deploy. If you are deciding what to learn in 2027, start with the systems you want to build. Then pick a language that lets you practice understanding, testing and maintaining those systems with an assistant in the loop.
 
