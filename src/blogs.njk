@@ -10,12 +10,18 @@ permalink: /blogs/
 <main class="blog-index" id="main-content">
 <header class="blog-index-header"><p class="section-kicker">The Bloogsite library</p><h1>Blogs</h1><p>Clear, practical guides for the subjects shaping your work, money, wellbeing, and everyday life.</p></header>
 
-<nav class="blog-filter-list" aria-label="Blog categories"><a class="active" href="/blogs/">All blogs</a>{% for cat in categories %}<a href="/categories/{{ cat.slug }}/">{{ cat.name }}</a>{% endfor %}</nav>
-
-{% if collections.topArticles.length %}
-<section class="blog-index-section" aria-labelledby="top-articles-title"><div class="section-heading"><div><p class="section-kicker">Reader essentials</p><h2 id="top-articles-title">Top articles</h2></div></div><div class="blogs blog-index-grid">{% for post in collections.topArticles %}{{ articleCard(post, categories, authors, collections.latestPosts) }}{% endfor %}</div></section>
-{% endif %}
-
-<section class="blog-index-section" aria-labelledby="new-articles-title"><div class="section-heading"><div><p class="section-kicker">Recently published</p><h2 id="new-articles-title">New articles</h2></div></div>
-{% if collections.posts.length %}<div class="blogs blog-index-grid">{% for post in collections.posts %}{{ articleCard(post, categories, authors, collections.latestPosts) }}{% endfor %}</div>{% else %}<div class="blog-empty-state"><h3>The library is being prepared.</h3><p>New practical guides will appear here as soon as they complete editorial review.</p><a href="/about/">Read our editorial mission →</a></div>{% endif %}</section>
+<section class="blog-index-section blog-library" aria-labelledby="new-articles-title" data-article-library>
+<div class="section-heading"><div><p class="section-kicker">Newest first</p><h2 id="new-articles-title">All articles</h2></div></div>
+{% if collections.posts.length %}
+<div class="blog-library-controls" data-library-controls>
+<label class="blog-library-search">Search articles<input type="search" data-library-search placeholder="Try a topic, question, or keyword" autocomplete="off" aria-controls="blog-library-grid"></label>
+<label class="blog-library-category">Category<select data-library-category aria-controls="blog-library-grid"><option value="">All categories</option>{% for cat in categories %}<option value="{{ cat.slug }}">{{ cat.name }}</option>{% endfor %}</select></label>
+</div>
+<p class="blog-library-status" data-library-status role="status" aria-live="polite">{{ collections.posts.length }} articles, newest first.</p>
+<div class="blogs blog-index-grid" id="blog-library-grid" data-library-grid>
+{% for post in collections.posts %}{{ articleCard(post, categories, authors, collections.latestPosts) }}{% endfor %}
+</div>
+<div class="blog-library-more-wrap"><button class="blog-library-more" type="button" data-library-more hidden>Load more articles</button></div>
+{% else %}<div class="blog-empty-state"><h3>The library is being prepared.</h3><p>New practical guides will appear here as soon as they complete editorial review.</p><a href="/about/">Read our editorial mission →</a></div>{% endif %}</section>
 </main>
+<script src="/assets/js/article-library.js?v={{ site.assetVersion }}" defer></script>

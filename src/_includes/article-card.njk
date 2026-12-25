@@ -9,7 +9,7 @@
 {% set cardAuthor = authors | selectattr("slug", "equalto", post.data.author) | first %}
 {% set cardReadingTime = post.templateContent | readingTime %}
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="{{ displayCategory }}" data-search-text="{{ cardTitle }} {{ cardExcerpt }} {{ cardCategory }}">
 <a href="{{ post.url }}" class="card" aria-labelledby="article-card-title-{{ cardId }}" aria-describedby="article-card-excerpt-{{ cardId }}">
 
 {% if post | isLatestPost(latestPosts) %}<span class="article-ribbon">New</span>{% elif post.data.topArticle %}<span class="article-ribbon article-ribbon-top">Top article</span>{% endif %}

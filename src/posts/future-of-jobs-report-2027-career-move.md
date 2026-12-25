@@ -7,6 +7,10 @@ image: /assets/img/uploads/future-of-jobs-report-2027-career-move-banner.webp
 imageAlt: "A woman considers her next career move beside a rising staircase."
 imageWidth: 2240
 imageHeight: 1260
+socialImage: /assets/img/uploads/future-of-jobs-report-2027-career-move-social.jpg
+socialImageAlt: "A woman considers career options beside a staircase of wooden steps."
+socialImageWidth: 1920
+socialImageHeight: 960
 draft: false
 ---
 

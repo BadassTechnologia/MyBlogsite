@@ -216,64 +216,15 @@ Tech Jobs
 <main class="blog-index" id="main-content">
 <header class="blog-index-header"><p class="section-kicker">The Bloogsite library</p><h1>Blogs</h1><p>Clear, practical guides for the subjects shaping your work, money, wellbeing, and everyday life.</p></header>
 
-<nav class="blog-filter-list" aria-label="Blog categories"><a class="active" href="/blogs/">All blogs</a><a href="/categories/tech/">Tech</a><a href="/categories/finance/">Finance</a><a href="/categories/education/">Education</a><a href="/categories/lifestyle/">Lifestyle</a><a href="/categories/ai-tools/">AI Tools</a><a href="/categories/health/">Health</a><a href="/categories/travel/">Travel</a><a href="/categories/trending/">Trending</a><a href="/categories/marketing/">Marketing</a><a href="/categories/tech-jobs/">Tech Jobs</a></nav>
+<section class="blog-index-section blog-library" aria-labelledby="new-articles-title" data-article-library>
+<div class="section-heading"><div><p class="section-kicker">Newest first</p><h2 id="new-articles-title">All articles</h2></div></div>
 
-
-<section class="blog-index-section" aria-labelledby="top-articles-title"><div class="section-heading"><div><p class="section-kicker">Reader essentials</p><h2 id="top-articles-title">Top articles</h2></div></div><div class="blogs blog-index-grid">
-
-
-
-
-
-
-
-
-
-
-<article class="article-card">
-<a href="/posts/how-to-create-your-own-minecraft-server-in-2027/" class="card" aria-labelledby="article-card-title-how-to-create-your-own-minecraft-server-in-2027" aria-describedby="article-card-excerpt-how-to-create-your-own-minecraft-server-in-2027">
-
-<span class="article-ribbon article-ribbon-top">Top article</span>
-
-<img
-class="card-image"
-src="/assets/img/uploads/minecraft-banner.png"
-alt="Minecraft server guide banner showing Java and Bedrock players around a shared game world"
-width="900"
-height="500"
-loading="lazy"
-decoding="async"
-onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
->
-
-<div class="content">
-
-<div class="card-meta-row">
-<span class="tag">Tech</span>
-
-<span class="card-reading-time" aria-label="15 minute read"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>15 min</span>
+<div class="blog-library-controls" data-library-controls>
+<label class="blog-library-search">Search articles<input type="search" data-library-search placeholder="Try a topic, question, or keyword" autocomplete="off" aria-controls="blog-library-grid"></label>
+<label class="blog-library-category">Category<select data-library-category aria-controls="blog-library-grid"><option value="">All categories</option><option value="tech">Tech</option><option value="finance">Finance</option><option value="education">Education</option><option value="lifestyle">Lifestyle</option><option value="ai-tools">AI Tools</option><option value="health">Health</option><option value="travel">Travel</option><option value="trending">Trending</option><option value="marketing">Marketing</option><option value="tech-jobs">Tech Jobs</option></select></label>
 </div>
-
-<h3 id="article-card-title-how-to-create-your-own-minecraft-server-in-2027">How to Create Your Own Minecraft Server in 2027</h3>
-
-<p id="article-card-excerpt-how-to-create-your-own-minecraft-server-in-2027">Set up a private Minecraft Java or Bedrock server, connect friends on your local network, configure essential settings, and solve common connection problems.</p>
-
-<div class="card-editorial-meta">
-<span class="card-author"><img src="/assets/img/brand/bloogsite-icon-white.png" alt="" width="44" height="44" loading="lazy" decoding="async"><span><strong>Bloogsite Editorial Team</strong><small>Author</small></span></span>
-<time datetime="2026-11-08T00:00:00.000Z"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 3v4M17 3v4M3 10h18"></path></svg>Nov 8, 2026</time>
-</div>
-
-<span class="read" aria-hidden="true">Read article →</span>
-
-</div>
-
-</a>
-</article>
-</div></section>
-
-
-<section class="blog-index-section" aria-labelledby="new-articles-title"><div class="section-heading"><div><p class="section-kicker">Recently published</p><h2 id="new-articles-title">New articles</h2></div></div>
-<div class="blogs blog-index-grid">
+<p class="blog-library-status" data-library-status role="status" aria-live="polite">11 articles, newest first.</p>
+<div class="blogs blog-index-grid" id="blog-library-grid" data-library-grid>
 
 
 
@@ -284,7 +235,8 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+
+<article class="article-card" data-library-card data-category="tech" data-search-text="Best Programming Languages for 2027: What Is Worth Learning When AI Can Code? Choose a programming language by the work you want to do and learn how to verify AI-generated code in that stack. Tech">
 <a href="/posts/best-programming-languages-2027-ai-era/" class="card" aria-labelledby="article-card-title-best-programming-languages-2027-ai-era" aria-describedby="article-card-excerpt-best-programming-languages-2027-ai-era">
 
 <span class="article-ribbon">New</span>
@@ -334,7 +286,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="tech" data-search-text="CPU vs. GPU vs. NPU: Which Processor Do You Need in 2027? Compare CPUs, GPUs, and NPUs by workload, software support, memory, latency, and battery life before choosing a 2027 PC. Tech">
 <a href="/posts/cpu-gpu-npu-2027/" class="card" aria-labelledby="article-card-title-cpu-gpu-npu-2027" aria-describedby="article-card-excerpt-cpu-gpu-npu-2027">
 
 <span class="article-ribbon">New</span>
@@ -384,7 +336,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="tech-jobs" data-search-text="What the Future of Jobs Report 2027 Means for Your Next Career Move Use the Future of Jobs Report 2027 to identify adjacent roles, check local hiring demand, and decide which skills to learn before paying for training. Tech Jobs">
 <a href="/posts/future-of-jobs-report-2027-career-move/" class="card" aria-labelledby="article-card-title-future-of-jobs-report-2027-career-move" aria-describedby="article-card-excerpt-future-of-jobs-report-2027-career-move">
 
 <span class="article-ribbon">New</span>
@@ -434,7 +386,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="health" data-search-text="Why Does Gen Z Report More Loneliness? What the Research Shows Explore what loneliness surveys measure, why young people may feel disconnected, and what research says about social media, transitions, and belonging. Health">
 <a href="/posts/gen-z-loneliness-research/" class="card" aria-labelledby="article-card-title-gen-z-loneliness-research" aria-describedby="article-card-excerpt-gen-z-loneliness-research">
 
 
@@ -484,7 +436,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="tech" data-search-text="Forward Deployed Engineer Jobs in 2027: What to Learn and How to Prepare Explore forward deployed engineering jobs for 2027, compare employer signals, and build a portfolio that shows you can take an AI workflow into production. Tech">
 <a href="/posts/forward-deployed-engineer-jobs-2027/" class="card" aria-labelledby="article-card-title-forward-deployed-engineer-jobs-2027" aria-describedby="article-card-excerpt-forward-deployed-engineer-jobs-2027">
 
 
@@ -534,7 +486,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="tech" data-search-text="How to Make a Story Video With ChatGPT and Golpo AI Turn a story idea into a short narrated video by drafting the script in ChatGPT, planning the scenes, and generating the visuals in Golpo AI. Tech">
 <a href="/posts/chatgpt-golpo-ai-storytelling/" class="card" aria-labelledby="article-card-title-chatgpt-golpo-ai-storytelling" aria-describedby="article-card-excerpt-chatgpt-golpo-ai-storytelling">
 
 
@@ -584,7 +536,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="education" data-search-text="2026 Nobel Prize in Physics: How Francis Halzen Found Cosmic Neutrinos in Antarctic Ice How Francis Halzen helped build IceCube, what it discovered in Antarctic ice, and why the work won the 2026 Nobel Prize in Physics. Education">
 <a href="/posts/francis-halzen-2026-nobel-prize-in-physics/" class="card" aria-labelledby="article-card-title-francis-halzen-2026-nobel-prize-in-physics" aria-describedby="article-card-excerpt-francis-halzen-2026-nobel-prize-in-physics">
 
 
@@ -634,7 +586,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="tech" data-search-text="What Was GTA Flu? Inside the November 19, 2026 GTA 6 Launch What GTA Flu meant when GTA 6 launched, how one Belfast school responded, and what launch sales can tell us about the hype. Tech">
 <a href="/posts/gta-flu-november-2026/" class="card" aria-labelledby="article-card-title-gta-flu-november-2026" aria-describedby="article-card-excerpt-gta-flu-november-2026">
 
 
@@ -684,7 +636,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="tech" data-search-text="Which Domain Extension Should Developers Choose in 2027? Compare .com, .org, .io, .ai, .dev, country-code domains, and modern extensions to choose the right address for your project. Tech">
 <a href="/posts/which-domain-extension-should-developers-choose-in-2027/" class="card" aria-labelledby="article-card-title-which-domain-extension-should-developers-choose-in-2027" aria-describedby="article-card-excerpt-which-domain-extension-should-developers-choose-in-2027">
 
 
@@ -734,7 +686,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="tech" data-search-text="10 Open-Source n8n Alternatives for 2027 Compared Compare 10 open-source n8n alternatives by workflow style, self-hosting cost, and use case, from visual app automation to Kubernetes jobs. Tech">
 <a href="/posts/open-source-n8n-alternatives-2027/" class="card" aria-labelledby="article-card-title-open-source-n8n-alternatives-2027" aria-describedby="article-card-excerpt-open-source-n8n-alternatives-2027">
 
 
@@ -784,7 +736,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 
 
-<article class="article-card">
+<article class="article-card" data-library-card data-category="tech" data-search-text="How to Create Your Own Minecraft Server in 2027 Set up a private Minecraft Java or Bedrock server, connect friends on your local network, configure essential settings, and solve common connection problems. Tech">
 <a href="/posts/how-to-create-your-own-minecraft-server-in-2027/" class="card" aria-labelledby="article-card-title-how-to-create-your-own-minecraft-server-in-2027" aria-describedby="article-card-excerpt-how-to-create-your-own-minecraft-server-in-2027">
 
 <span class="article-ribbon article-ribbon-top">Top article</span>
@@ -823,8 +775,12 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 </a>
 </article>
-</div></section>
+
+</div>
+<div class="blog-library-more-wrap"><button class="blog-library-more" type="button" data-library-more hidden>Load more articles</button></div>
+</section>
 </main>
+<script src="/assets/js/article-library.js?v=local" defer></script>
 
 
 <footer class="site-footer">

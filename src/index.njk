@@ -94,10 +94,10 @@ activeNav: home
 <p class="section-kicker">Fresh from Bloogsite</p>
 <h2 id="featured-title">Latest practical guides</h2>
 </div>
-<a href="/categories/" class="view-all-link">Explore every topic →</a>
+<a href="/blogs/" class="view-all-link">Browse all articles →</a>
 </div>
-<div class="blogs">
-{% for post in collections.posts | limit(3) %}
+<div class="blogs latest-article-grid">
+{% for post in collections.posts | limit(6) %}
 {{ articleCard(post, categories, authors, collections.latestPosts) }}
 {% endfor %}
 </div>
