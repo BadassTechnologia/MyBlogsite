@@ -40,6 +40,18 @@ layout: base.njk
 {% endif %}
 </div>
 
+<nav class="article-feedback-summary" aria-label="Article feedback" data-feedback-summary data-post-slug="{{ page.fileSlug }}">
+<a href="#article-feedback">
+<span aria-hidden="true">♥</span><span class="visually-hidden">Likes </span><span data-count-likes aria-live="polite">0</span>
+</a>
+<a href="#article-feedback">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L7 9m5-5 5 5"></path><path d="M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"></path></svg><span class="visually-hidden">Shares </span><span data-count-shares aria-live="polite">0</span>
+</a>
+<a href="#article-comments">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-9.5A7.5 7.5 0 0 1 10.5 4H12a8 8 0 0 1 8 7.5Z"></path></svg><span class="visually-hidden">Comments </span><span data-count-comments aria-live="polite">0</span>
+</a>
+</nav>
+
 <div class="post-body">
 {{ content | safe }}
 </div>
@@ -60,6 +72,50 @@ layout: base.njk
 </div>
 </div>
 {% endif %}
+
+<section class="article-feedback" id="article-feedback" aria-labelledby="article-feedback-title" data-feedback data-post-slug="{{ page.fileSlug }}">
+<header class="article-feedback-heading">
+<p class="section-kicker">Join the discussion</p>
+<h2 id="article-feedback-title">Was this article helpful?</h2>
+</header>
+
+<div class="article-feedback-actions" aria-label="Article feedback actions">
+<button class="feedback-action feedback-love" type="button" data-action="like" aria-pressed="false">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.8c0 5.3-8.8 11-8.8 11s-8.8-5.7-8.8-11a4.8 4.8 0 0 1 8.8-2.7 4.8 4.8 0 0 1 8.8 2.7Z"></path></svg>
+<span>Love this article</span><span class="feedback-action-count" data-count-likes>0</span>
+</button>
+<button class="feedback-action" type="button" data-action="share">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L7 9m5-5 5 5"></path><path d="M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"></path></svg>
+<span>Share</span><span class="feedback-action-count" data-count-shares>0</span>
+</button>
+<a class="feedback-action" href="#article-comments">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-9.5A7.5 7.5 0 0 1 10.5 4H12a8 8 0 0 1 8 7.5Z"></path></svg>
+<span>Comments</span><span class="feedback-action-count" data-count-comments>0</span>
+</a>
+</div>
+
+<p class="feedback-status" role="status" aria-live="polite" data-feedback-status></p>
+
+<section class="article-comments" id="article-comments" aria-labelledby="article-comments-title">
+<div class="article-comments-heading"><h3 id="article-comments-title">Reader comments</h3><span data-count-comments>0</span></div>
+<ol class="comment-list" data-comment-list aria-live="polite"></ol>
+<p class="comment-empty" data-comment-empty>No comments yet. You can start the conversation.</p>
+
+<form class="comment-form" data-comment-form>
+<label for="feedback-display-name">Name <span>(optional)</span></label>
+<input id="feedback-display-name" name="displayName" type="text" maxlength="40" autocomplete="nickname" placeholder="Anonymous reader">
+<label for="feedback-comment">Your comment</label>
+<textarea id="feedback-comment" name="body" rows="5" minlength="3" maxlength="2000" required placeholder="Share a useful thought or question…"></textarea>
+<div class="comment-form-footer">
+<div class="turnstile-widget" data-turnstile><span class="turnstile-preview-note" data-turnstile-preview-note hidden>Security check appears when the Cloudflare feedback API is running.</span></div>
+<button class="button primary-btn comment-submit" type="submit" disabled>Post comment</button>
+</div>
+<p class="comment-privacy-note">No account or email is needed. Comments are public and may be removed if they contain spam or abuse.</p>
+</form>
+</section>
+</section>
+
+<script defer src="/assets/js/article-feedback.js?v={{ site.assetVersion }}"></script>
 
 {% if related.length %}
 <aside class="related-articles" aria-labelledby="related-articles-title">
