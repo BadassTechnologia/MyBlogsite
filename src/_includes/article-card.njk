@@ -1,9 +1,10 @@
-{% macro articleCard(post, categories, authors) %}
+{% macro articleCard(post, categories, authors, latestPosts) %}
 {% set cardTitle = post.data.title or "Untitled article" %}
 {% set cardExcerpt = post.data.excerpt or "Open this article to learn more." %}
 {% set cardImage = post.data.image or "/assets/img/article-fallback.svg" %}
 {% set cardImageAlt = post.data.imageAlt or "" %}
-{% set cardCategory = post.data.category | catName(categories) %}
+{% set displayCategory = post.data | displayCategory %}
+{% set cardCategory = displayCategory | catName(categories) %}
 {% set cardId = post.page.fileSlug or loop.index %}
 {% set cardAuthor = authors | selectattr("slug", "equalto", post.data.author) | first %}
 {% set cardReadingTime = post.templateContent | readingTime %}
@@ -11,7 +12,7 @@
 <article class="article-card">
 <a href="{{ post.url }}" class="card" aria-labelledby="article-card-title-{{ cardId }}" aria-describedby="article-card-excerpt-{{ cardId }}">
 
-{% if post.data.featured %}<span class="article-ribbon">Featured</span>{% elif post.data.topArticle %}<span class="article-ribbon article-ribbon-top">Top article</span>{% endif %}
+{% if post | isLatestPost(latestPosts) %}<span class="article-ribbon">New</span>{% elif post.data.topArticle %}<span class="article-ribbon article-ribbon-top">Top article</span>{% endif %}
 
 <img
 class="card-image"
@@ -28,6 +29,7 @@ onerror="this.onerror=null;this.src='/assets/img/article-fallback.svg';"
 
 <div class="card-meta-row">
 <span class="tag">{{ cardCategory }}</span>
+{% if post.data.trending %}<span class="tag trending-tag">Trending</span>{% endif %}
 {% if cardReadingTime %}<span class="card-reading-time" aria-label="{{ cardReadingTime }} minute read"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>{{ cardReadingTime }} min</span>{% endif %}
 </div>
 

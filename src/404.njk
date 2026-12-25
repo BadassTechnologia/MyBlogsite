@@ -32,7 +32,7 @@ eleventyExcludeFromCollections: true
 {% for post in recentPosts %}
 <li>
 <a href="{{ post.url }}">
-<span>{{ post.data.category | catName(categories) }}</span>
+<span>{{ post.data | displayCategory | catName(categories) }}</span>
 <strong>{{ post.data.title or "Untitled article" }}</strong>
 <span class="not-found-read">Read article →</span>
 </a>

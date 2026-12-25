@@ -7,7 +7,7 @@ eleventyExcludeFromCollections: true
   {
     "title": {{ post.data.title | json | safe }},
     "excerpt": {{ post.data.excerpt | json | safe }},
-    "category": {{ post.data.category | catName(categories) | json | safe }},
+    "category": {{ post.data | displayCategory | catName(categories) | json | safe }},
     "url": {{ post.url | json | safe }}
   }{% if not loop.last %},{% endif %}
 {%- endfor %}

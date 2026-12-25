@@ -16,6 +16,7 @@
 
 
 
+
 <title>Privacy Policy</title>
 
 <meta name="description" content="Learn how Bloogsite handles website analytics, external links, and information shared through the site.">
@@ -196,7 +197,7 @@ Tech Jobs
 
 </div></div>
 <div class="blog-mega-recent"><p>Featured &amp; recently published</p>
-<a href="/posts/how-to-create-your-own-minecraft-server-in-2027/"><strong>How to Create Your Own Minecraft Server in 2027</strong><span>Read article →</span></a>
+<a href="/posts/best-programming-languages-2027-ai-era/"><strong>Best Programming Languages for 2027: What Is Worth Learning When AI Can Code?</strong><span>Read article →</span></a><a href="/posts/cpu-gpu-npu-2027/"><strong>CPU vs. GPU vs. NPU: Which Processor Do You Need in 2027?</strong><span>Read article →</span></a><a href="/posts/future-of-jobs-report-2027-career-move/"><strong>What the Future of Jobs Report 2027 Means for Your Next Career Move</strong><span>Read article →</span></a>
 <a class="blog-mega-all" href="/blogs/">View all blogs →</a></div>
 </div>
 
@@ -337,6 +338,20 @@ Tech Jobs
     mobileQuery.addListener(handleBreakpointChange);
   }
 })();
+</script>
+
+<script>
+document.addEventListener('click', function (event) {
+  var trigger = event.target.closest('.youtube-preview-trigger');
+  if (!trigger) return;
+  var iframe = document.createElement('iframe');
+  iframe.src = trigger.getAttribute('data-embed-url');
+  iframe.title = trigger.getAttribute('aria-label') || 'YouTube video';
+  iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+  iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+  iframe.allowFullscreen = true;
+  trigger.replaceWith(iframe);
+});
 </script>
 
 </body>

@@ -53,6 +53,36 @@ environment variables:
 The related markup is omitted when a variable is empty. Analytics should be
 activated only after the site's consent and privacy requirements are approved.
 
+## Article publishing features
+
+### Scheduled Trending placement
+
+An article can temporarily appear in Trending while keeping its permanent
+category in `category`. Add these fields to its front matter:
+
+```yaml
+category: tech
+trending: true
+trendingUntil: 2026-12-30
+```
+
+It appears under Trending through the listed date and returns to Tech on the
+first build after that date. Its Trending tag remains on the article. To run
+that build automatically, create a Cloudflare Pages deploy hook and save its
+URL as the GitHub Actions secret `CLOUDFLARE_PAGES_DEPLOY_HOOK`. The scheduled
+workflow checks daily; without this secret, Cloudflare must be rebuilt by a
+normal deployment after the end date.
+
+### YouTube video previews
+
+In a Markdown post, use the `youtubePreview` shortcode with a YouTube watch,
+short, or youtu.be link. The preview thumbnail is fetched from YouTube, while
+the privacy-enhanced video player loads only after the reader activates Play.
+
+```njk
+{% youtubePreview "https://www.youtube.com/watch?v=VIDEO_ID", "A useful video title" %}
+```
+
 ## Local editorial preview before publishing
 
 Use the local CMS workflow to write and preview an article without creating a

@@ -3,14 +3,14 @@ layout: base.njk
 ---
 {% from "article-card.njk" import articleCard %}
 {% set authorData = authors | selectattr("slug", "equalto", author) | first %}
-{% set catData = categories | selectattr("slug", "equalto", category) | first %}
-{% set categoryName = catData.name if catData else (category or "General") %}
+{% set displayCategory = category | displayCategory(trending, trendingUntil) %}
+{% set categoryName = displayCategory | catName(categories) if displayCategory else "General" %}
 {% set minutesToRead = content | readingTime %}
-{% set related = collections.postsByCategory[category] | relatedPosts(page.url, 3) %}
+{% set related = collections.postsByCategory[displayCategory] | relatedPosts(page.url, 3) %}
 {% set safeVideoUrl = videoUrl | safeEmbedUrl %}
 
 <div class="breadcrumb">
-<a href="/">Home</a> / <a href="/blogs/">Blogs</a> / <a href="/categories/{{ category }}/">{{ categoryName }}</a>
+<a href="/">Home</a> / <a href="/blogs/">Blogs</a> / <a href="/categories/{{ displayCategory }}/">{{ categoryName }}</a>
 </div>
 
 <article class="post-page">
@@ -21,6 +21,8 @@ layout: base.njk
 
 <div class="post-reading-column">
 <span class="tag">{{ categoryName }}</span>
+{% if trending %}<span class="tag trending-tag">Trending</span>{% endif %}
+{% if page | isLatestPost(collections.latestPosts) %}<span class="tag latest-tag">New</span>{% endif %}
 
 <h1>{{ title }}</h1>
 
@@ -30,6 +32,7 @@ layout: base.njk
 <span>{{ authorData.name }}</span>
 <span>·</span>
 {% endif %}
+
 <span>{{ date | compactDate }}</span>
 {% if minutesToRead %}
 <span aria-hidden="true">·</span>
@@ -65,18 +68,18 @@ layout: base.njk
 <p class="related-articles-eyebrow">Continue exploring</p>
 <h2 id="related-articles-title">More from {{ categoryName }}</h2>
 </div>
-<a href="/categories/{{ category }}/">View all {{ categoryName }} articles →</a>
+<a href="/categories/{{ displayCategory }}/">View all {{ categoryName }} articles →</a>
 </div>
 
 <div class="related-articles-grid">
 {% for relatedPost in related %}
-{{ articleCard(relatedPost, categories, authors) }}
+{{ articleCard(relatedPost, categories, authors, collections.latestPosts) }}
 {% endfor %}
 </div>
 </aside>
 {% else %}
 <nav class="post-category-return" aria-label="Continue reading">
-<a href="/categories/{{ category }}/">Browse more {{ categoryName }} articles →</a>
+<a href="/categories/{{ displayCategory }}/">Browse more {{ categoryName }} articles →</a>
 </nav>
 {% endif %}
 

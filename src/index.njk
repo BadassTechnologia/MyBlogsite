@@ -98,7 +98,7 @@ activeNav: home
 </div>
 <div class="blogs">
 {% for post in collections.posts | limit(3) %}
-{{ articleCard(post, categories, authors) }}
+{{ articleCard(post, categories, authors, collections.latestPosts) }}
 {% endfor %}
 </div>
 </section>

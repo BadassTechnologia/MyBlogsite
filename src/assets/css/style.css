@@ -955,14 +955,22 @@ font-size:inherit;
 }
 
 .post-body table{
-display:block;
-width:max-content;
+width:100%;
 max-width:100%;
 margin:28px 0;
 overflow-x:auto;
+overscroll-behavior-x:contain;
 border-collapse:collapse;
+table-layout:auto;
 font-size:15px;
 }
+
+.post-body table{table-layout:fixed;}
+.post-body th:first-child,.post-body td:first-child{width:24%;}
+
+.table-scroll{max-width:100%;margin:28px 0;overflow-x:auto;overscroll-behavior-x:contain;}
+.table-scroll table{margin:0;}
+.table-scroll:focus-visible{outline:3px solid #4f46e5;outline-offset:3px;}
 
 .post-body th,
 .post-body td{
@@ -970,6 +978,8 @@ padding:12px 14px;
 border:1px solid #dfe3eb;
 text-align:left;
 vertical-align:top;
+overflow-wrap:break-word;
+word-break:normal;
 }
 
 .post-body th{
@@ -994,6 +1004,20 @@ width:100%;
 height:100%;
 border:0;
 }
+
+.youtube-preview{margin:30px 0;}
+.youtube-preview-trigger{position:relative;display:block;width:100%;padding:0;overflow:hidden;border:0;border-radius:14px;background:#111;cursor:pointer;aspect-ratio:16/9;}
+.youtube-preview-trigger img{display:block;width:100%;height:100%;object-fit:cover;}
+.youtube-preview-play{position:absolute;top:50%;left:50%;display:grid;width:68px;height:48px;place-items:center;transform:translate(-50%,-50%);border-radius:14px;background:#e62117;color:#fff;transition:transform .18s ease,background .18s ease;}
+.youtube-preview-play svg{width:30px;height:30px;fill:currentColor;}
+.youtube-preview-trigger:hover .youtube-preview-play,.youtube-preview-trigger:focus-visible .youtube-preview-play{transform:translate(-50%,-50%) scale(1.08);background:#c91d14;}
+.youtube-preview-trigger:focus-visible{outline:3px solid #4f46e5;outline-offset:3px;}
+.youtube-preview iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;}
+.youtube-preview figcaption{margin-top:8px;color:#626879;font-size:.9em;}
+.trending-tag{background:#fff1e8;color:#b45309;}
+.latest-tag{background:#eef2ff;color:#4f46e5;}
+
+@media(max-width:600px){.table-scroll table{min-width:48rem;}}
 
 .author-box{
 margin-top:50px;

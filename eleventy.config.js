@@ -13,6 +13,14 @@ module.exports = function (eleventyConfig) {
       .sort((a, b) => b.date - a.date);
   });
 
+  eleventyConfig.addCollection("latestPosts", function (collectionApi) {
+    return collectionApi
+      .getFilteredByGlob("src/posts/*.md")
+      .filter((post) => !post.data.draft)
+      .sort((a, b) => b.date - a.date)
+      .slice(0, 3);
+  });
+
   // Posts grouped by category slug -> { tech: [...], finance: [...] }
   eleventyConfig.addCollection("postsByCategory", function (collectionApi) {
     const posts = collectionApi
@@ -21,7 +29,7 @@ module.exports = function (eleventyConfig) {
 
     const grouped = {};
     posts.forEach((post) => {
-      const cat = post.data.category;
+      const cat = getDisplayCategory(post.data);
       if (!cat) return;
       if (!grouped[cat]) grouped[cat] = [];
       grouped[cat].push(post);
@@ -137,6 +145,33 @@ module.exports = function (eleventyConfig) {
       .slice(0, limit);
   });
 
+  eleventyConfig.addFilter("isLatestPost", function (post, latestPosts) {
+    return (latestPosts || []).some((latest) => latest.url === post.url);
+  });
+
+  eleventyConfig.addFilter("displayCategory", function (data, trending, trendingUntil) {
+    const postData = typeof data === "string"
+      ? { category: data, trending, trendingUntil }
+      : (data || {});
+    return getDisplayCategory(postData);
+  });
+
+  eleventyConfig.addShortcode("youtubePreview", function (value, title = "YouTube video") {
+    const videoId = getYouTubeId(value);
+    if (!videoId) return "";
+    const safeTitle = escapeHtml(String(title));
+    const embedUrl = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+    const thumbnailUrl = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+    return `<figure class="youtube-preview"><button class="youtube-preview-trigger" type="button" data-embed-url="${embedUrl}" aria-label="Play ${safeTitle}"><img src="${thumbnailUrl}" alt="" loading="lazy" decoding="async"><span class="youtube-preview-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"></path></svg></span><span class="visually-hidden">Play ${safeTitle}</span></button><figcaption>${safeTitle}</figcaption></figure>`;
+  });
+
+  eleventyConfig.addTransform("responsiveTables", function (content, outputPath) {
+    if (!outputPath || !outputPath.endsWith(".html") || !content.includes("<table")) return content;
+    return content.replace(/<table\b[^>]*>[\s\S]*?<\/table>/gi, (table) =>
+      `<div class="table-scroll" role="region" aria-label="Scrollable data table" tabindex="0">${table}</div>`
+    );
+  });
+
   eleventyConfig.addFilter("safeEmbedUrl", function (value) {
     if (!value) return "";
     try {
@@ -163,3 +198,33 @@ module.exports = function (eleventyConfig) {
     htmlTemplateEngine: "njk",
   };
 };
+
+function getDisplayCategory(data) {
+  const until = data.trendingUntil ? new Date(`${data.trendingUntil}T23:59:59Z`) : null;
+  if (data.trending === true && until && !Number.isNaN(until.getTime()) && Date.now() <= until.getTime()) {
+    return "trending";
+  }
+  return data.category || "";
+}
+
+function getYouTubeId(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol !== "https:") return "";
+    let id = "";
+    if (["youtu.be", "www.youtu.be"].includes(url.hostname)) id = url.pathname.split("/")[1];
+    if (["youtube.com", "www.youtube.com", "m.youtube.com"].includes(url.hostname)) {
+      if (url.pathname === "/watch") id = url.searchParams.get("v");
+      else id = url.pathname.match(/^\/(?:shorts|embed)\/([^/]+)/)?.[1] || "";
+    }
+    return /^[A-Za-z0-9_-]{11}$/.test(id || "") ? id : "";
+  } catch (error) {
+    return "";
+  }
+}
+
+function escapeHtml(value) {
+  return value.replace(/[&<>"']/g, (character) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+  })[character]);
+}

@@ -8,6 +8,7 @@
 <link rel="apple-touch-icon" href="/assets/img/brand/bloogsite-icon-white.png?v={{ site.assetVersion }}">
 
 {% set pageTitle = title or site.name %}
+{% set pageCategory = category | displayCategory(trending, trendingUntil) %}
 {% set browserTitle = (pageTitle + " - " + site.name) if category else pageTitle %}
 {% set pageDescription = description or excerpt or site.defaultDescription %}
 {% set pageImage = socialImage or image or site.defaultImage %}
@@ -41,7 +42,7 @@
 {% endif %}
 <meta property="og:url" content="{{ pageUrl }}">
 {% if category %}
-<meta property="article:section" content="{{ category | catName(categories) }}">
+<meta property="article:section" content="{{ pageCategory | catName(categories) }}">
 <meta property="article:published_time" content="{{ (date or page.date) | isoDate }}">
 {% endif %}
 
@@ -79,7 +80,7 @@
   "image": [{{ pageImage | absoluteUrl(site.url) | json | safe }}],
   {% if updated %}"dateModified": {{ updated | isoDate | json | safe }},{% endif %}
   "datePublished": {{ (date or page.date) | isoDate | json | safe }},
-  "articleSection": {{ category | catName(categories) | json | safe }},
+  "articleSection": {{ pageCategory | catName(categories) | json | safe }},
   "mainEntityOfPage": {{ pageUrl | json | safe }},
   "author": {
     "@type": {{ ("Organization" if schemaAuthor and schemaAuthor.slug == "ashok" else "Person") | json | safe }},
@@ -102,7 +103,7 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
 {"@type":"ListItem","position":1,"name":"Home","item":{{ site.url | json | safe }}},
 {"@type":"ListItem","position":2,"name":"Blogs","item":{{ (site.url + "/blogs/") | json | safe }}},
-{"@type":"ListItem","position":3,"name":{{ (category or activeCategory) | catName(categories) | json | safe }},"item":{{ (site.url + "/categories/" + (category or activeCategory) + "/") | json | safe }}}{% if category %},
+{"@type":"ListItem","position":3,"name":{{ (pageCategory or activeCategory) | catName(categories) | json | safe }},"item":{{ (site.url + "/categories/" + (pageCategory or activeCategory) + "/") | json | safe }}}{% if category %},
 {"@type":"ListItem","position":4,"name":{{ title | json | safe }},"item":{{ pageUrl | json | safe }}}{% endif %}
 ]}
 </script>
@@ -290,6 +291,20 @@ gtag('config', '{{ site.googleAnalyticsId }}');
     mobileQuery.addListener(handleBreakpointChange);
   }
 })();
+</script>
+
+<script>
+document.addEventListener('click', function (event) {
+  var trigger = event.target.closest('.youtube-preview-trigger');
+  if (!trigger) return;
+  var iframe = document.createElement('iframe');
+  iframe.src = trigger.getAttribute('data-embed-url');
+  iframe.title = trigger.getAttribute('aria-label') || 'YouTube video';
+  iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+  iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+  iframe.allowFullscreen = true;
+  trigger.replaceWith(iframe);
+});
 </script>
 
 </body>
