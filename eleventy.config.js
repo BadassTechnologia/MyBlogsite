@@ -42,16 +42,6 @@ module.exports = function (eleventyConfig) {
     return grouped;
   });
 
-  eleventyConfig.addCollection("topArticles", function (collectionApi) {
-    const posts = collectionApi
-      .getFilteredByGlob("src/posts/*.md")
-      .filter((post) => !post.data.draft);
-    const selected = posts.filter((post) => post.data.topArticle || post.data.featured);
-    return (selected.length ? selected : posts)
-      .sort((a, b) => b.date - a.date)
-      .slice(0, 5);
-  });
-
   // Public HTML pages for the sitemap. Drafts, utility output, and the 404
   // recovery page must not be advertised as indexable production content.
   eleventyConfig.addCollection("sitemapPages", function (collectionApi) {
