@@ -103,7 +103,7 @@ For classroom material, ask [ChatGPT](https://chatgpt.com/) to flag terms a lear
 
 The same check helps with a promotional video. Specify the problem the audience faces and show the action the product supports. Verify demonstrations and product claims before generating the narration. A polished cut will carry whatever story you gave it, including a claim you have not checked.
 
-[Watch the video on YouTube](https://youtu.be/Q1IUOHlBEo8)
+{% youtubePreview "https://youtu.be/Q1IUOHlBEo8", "Watch the video on YouTube" %}
 
 ## Use the workflow for a developer demo or game tutorial
 

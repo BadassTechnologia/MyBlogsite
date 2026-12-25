@@ -157,12 +157,7 @@ module.exports = function (eleventyConfig) {
   });
 
   eleventyConfig.addShortcode("youtubePreview", function (value, title = "YouTube video") {
-    const videoId = getYouTubeId(value);
-    if (!videoId) return "";
-    const safeTitle = escapeHtml(String(title));
-    const embedUrl = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
-    const thumbnailUrl = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
-    return `<figure class="youtube-preview"><button class="youtube-preview-trigger" type="button" data-embed-url="${embedUrl}" aria-label="Play ${safeTitle}"><img src="${thumbnailUrl}" alt="" loading="lazy" decoding="async"><span class="youtube-preview-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"></path></svg></span><span class="visually-hidden">Play ${safeTitle}</span></button><figcaption>${safeTitle}</figcaption></figure>`;
+    return buildYouTubePreview(value, title);
   });
 
   eleventyConfig.addTransform("responsiveTables", function (content, outputPath) {
@@ -221,6 +216,15 @@ function getYouTubeId(value) {
   } catch (error) {
     return "";
   }
+}
+
+function buildYouTubePreview(value, title = "YouTube video") {
+  const videoId = getYouTubeId(value);
+  if (!videoId) return "";
+  const safeTitle = escapeHtml(String(title));
+  const embedUrl = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+  const thumbnailUrl = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+  return `<figure class="youtube-preview"><button class="youtube-preview-trigger" type="button" data-embed-url="${embedUrl}" aria-label="Play ${safeTitle}"><img src="${thumbnailUrl}" alt="" loading="lazy" decoding="async"><span class="youtube-preview-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"></path></svg></span><span class="visually-hidden">Play ${safeTitle}</span></button><figcaption>${safeTitle}</figcaption></figure>`;
 }
 
 function escapeHtml(value) {

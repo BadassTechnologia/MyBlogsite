@@ -76,8 +76,9 @@ normal deployment after the end date.
 ### YouTube video previews
 
 In a Markdown post, use the `youtubePreview` shortcode with a YouTube watch,
-short, or youtu.be link. The preview thumbnail is fetched from YouTube, while
-the privacy-enhanced video player loads only after the reader activates Play.
+short, or youtu.be link. A plain Markdown link stays a text link. The preview
+thumbnail is fetched from YouTube, while the privacy-enhanced video player
+loads only after the reader activates Play.
 
 ```njk
 {% youtubePreview "https://www.youtube.com/watch?v=VIDEO_ID", "A useful video title" %}
