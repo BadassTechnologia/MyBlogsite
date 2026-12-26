@@ -40,12 +40,19 @@
 
   function renderComment(comment) {
     var item = document.createElement("li");
-    item.className = "comment-item";
+    item.className = comment.parentCommentId ? "comment-item comment-reply" : "comment-item";
+    if (comment.id) item.dataset.commentId = comment.id;
 
     var header = document.createElement("div");
     header.className = "comment-item-header";
     var author = document.createElement("strong");
     author.textContent = comment.displayName || "Anonymous reader";
+    if (comment.authorRole === "author") {
+      var badge = document.createElement("span");
+      badge.className = "comment-author-badge";
+      badge.textContent = "Author reply";
+      author.append(" ", badge);
+    }
     var date = document.createElement("time");
     date.dateTime = comment.createdAt;
     var parsedDate = new Date(comment.createdAt);
@@ -62,8 +69,24 @@
 
   function renderComments(comments) {
     commentList.replaceChildren();
+    var roots = new Map();
     (comments || []).forEach(function (comment) {
-      commentList.appendChild(renderComment(comment));
+      if (!comment.parentCommentId) {
+        var rootItem = renderComment(comment);
+        roots.set(comment.id, rootItem);
+        commentList.appendChild(rootItem);
+      } else {
+        var parent = roots.get(comment.parentCommentId);
+        if (!parent) return;
+        var replies = parent.querySelector(":scope > .comment-replies");
+        if (!replies) {
+          replies = document.createElement("ol");
+          replies.className = "comment-replies";
+          replies.setAttribute("aria-label", "Replies");
+          parent.appendChild(replies);
+        }
+        replies.appendChild(renderComment(comment));
+      }
     });
     emptyState.hidden = Boolean((comments || []).length);
   }

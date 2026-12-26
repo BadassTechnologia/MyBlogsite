@@ -80,7 +80,20 @@ export async function onRequestGet({ request, env, params }) {
   try {
     const counts = await readCounts(env.FEEDBACK_DB, slug);
     const result = await env.FEEDBACK_DB.prepare(
-      "SELECT id, display_name AS displayName, body, created_at AS createdAt FROM article_comments WHERE post_slug = ? ORDER BY created_at DESC LIMIT 50",
+      `WITH root_comments AS (
+        SELECT id, created_at
+        FROM article_comments
+        WHERE post_slug = ? AND parent_comment_id IS NULL
+        ORDER BY created_at DESC
+        LIMIT 50
+      )
+      SELECT comment.id, comment.display_name AS displayName, comment.body,
+        comment.created_at AS createdAt, comment.parent_comment_id AS parentCommentId,
+        comment.author_role AS authorRole
+      FROM article_comments AS comment
+      JOIN root_comments AS root
+        ON comment.id = root.id OR comment.parent_comment_id = root.id
+      ORDER BY root.created_at DESC, comment.created_at ASC`,
     ).bind(slug).all();
     const id = getVisitorId(request);
     const liked = await env.FEEDBACK_DB.prepare(
@@ -162,6 +175,8 @@ export async function onRequestPost({ request, env, params }) {
         displayName: displayName || "Anonymous reader",
         body,
         createdAt: new Date().toISOString(),
+        parentCommentId: null,
+        authorRole: "reader",
       };
       await db.prepare(
         "INSERT INTO article_comments (id, post_slug, visitor_id, display_name, body) VALUES (?, ?, ?, ?, ?)",

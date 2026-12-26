@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Author comment replies - Bloogsite
+description: Private comment reply dashboard for the Bloogsite author.
+noindex: true
+permalink: /editor/comments/
+eleventyExcludeFromCollections: true
+---
+<main class="author-replies-page" id="main-content">
+  <header class="author-replies-heading">
+    <h1>Reader comments</h1>
+    <p>Reply as the Bloogsite Editorial Team. Your replies appear beneath each reader comment.</p>
+  </header>
+  <p class="author-replies-status" role="status" aria-live="polite" data-author-status>Loading comments…</p>
+  <ol class="author-comment-list" data-author-comment-list></ol>
+  <p data-author-empty hidden>No reader comments to reply to yet.</p>
+</main>
+<script defer src="/assets/js/author-comment-replies.js?v={{ site.assetVersion }}"></script>
