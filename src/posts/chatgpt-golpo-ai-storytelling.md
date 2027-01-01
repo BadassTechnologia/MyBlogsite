@@ -1,7 +1,7 @@
 ---
 title: "How to Make a Story Video With ChatGPT and Golpo AI"
 date: 2026-11-22
-category: tech
+category: AI Tools
 excerpt: "Turn a story idea into a short narrated video by drafting the script in ChatGPT, planning the scenes, and generating the visuals in Golpo AI."
 draft: true
 ---
