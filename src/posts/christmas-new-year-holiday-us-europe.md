@@ -6,7 +6,8 @@ excerpt: "Compare holiday destinations for US and European travelers by total tr
 draft: true
 ---
 
-{add banner image here}
+<img width="2240" height="1260" alt="blog-banner-27" src="https://github.com/user-attachments/assets/cab08bb4-4846-46ca-a0a7-3dba1bf4c07c" />
+
 
 A cheap flight on Christmas Day can turn into an expensive trip if your airport transfer stops early, your hotel requires a festive dinner and the attraction you came for closes until December 27. Compare the week you will actually spend there. For December 25 through the first week of January, shortlist places with a good arrival-day plan, activities that work on holiday hours and more than one practical way home.
 
@@ -25,6 +26,9 @@ The table uses cost drivers because actual fares, room prices and availability d
 ## San Juan when warmth is the priority
 
 Choose the area based on what you want to do on a short day. A base in or near the historic district can make walking visits easier. A beach-oriented stay can reduce travel time if you expect to spend every morning near the water. Put your planned activities on a map and check how you would get between them if holiday service is reduced. The National Park Service publishes operating hours for San Juan National Historic Site. Check the date and location before making a fort the main event on arrival day.
+
+<img width="2240" height="1260" alt="blog-banner-28" src="https://github.com/user-attachments/assets/42b794d7-238b-43e8-898c-5c638ba7ef9f" />
+
 
 Price a flight into San Juan with all bags and family seating included where relevant. Compare the transfer with the lodging difference. A room outside your activity area may lose its advantage if you pay for several trips each day. Plan one independent meal option on Christmas Day in case your preferred reservation falls through. Check current entry documentation for each traveler separately if your trip involves international connections.
 
@@ -48,7 +52,7 @@ Compare the whole journey from your door, particularly for a short trip. A cheap
 
 ## Lisbon when you want a city break with flexible days
 
-Plan around neighborhoods and places you can explore without a ticket, then select indoor attractions as anchors. Check season-specific hours directly. If you need step-free movement, verify the walking route and transit stops before relying on a property described as central. Compare the walk between the hotel, dinner and the return route on New Year's Eve. A trip made of short blocks is easier to adjust than one depending on several cross-town reservations each day.
+Plan around neighborhoods and places you can explore without a ticket, then select indoor attractions as anchors. Check season-specific hours directly. If you need step-free movement, verify the walking route and transit stops before relying on a property described as central. Compare the walk between the hotel, dinner, and the return route on New Year's Eve. A trip made of short blocks is easier to adjust than one depending on several cross-town reservations each day.
 
 ## Compare the real trip cost in ten minutes
 
